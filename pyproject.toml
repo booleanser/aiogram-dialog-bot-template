@@ -2,7 +2,7 @@
 name = "aiogram-bot-template"
 version = "0.1.0"
 description = ""
-authors = ["booleanser <supermomentsofgames@gmail.com>"]
+authors = ["booleanser <70077088+booleanser@users.noreply.github.com>"]
 readme = "README.md"
 
 [tool.poetry.dependencies]
